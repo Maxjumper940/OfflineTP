@@ -1,0 +1,17 @@
+name: OfflineTP
+version: 1.0.1
+main: com.example.offlinetp.OfflineTPPlugin
+api-version: '1.21'
+authors: [MaxJumper_, Casual_DAViD]
+description: Teleport to where a player logged out, with a short history per player.
+
+commands:
+  offtp:
+    description: Teleport to a player's logout location, or list their recent logouts.
+    usage: /offtp <player> [number] | /offtp info <player>
+    permission: offlinetp.use
+
+permissions:
+  offlinetp.use:
+    description: Use /offtp.
+    default: op
